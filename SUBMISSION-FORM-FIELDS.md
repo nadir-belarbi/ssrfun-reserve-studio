@@ -41,7 +41,7 @@ Basket (10,000 bps on-chain):
 Why? 7 of 9 Beta Reserves are currently negative—combining 0.5% mint / 0% redeem friction with a crypto + xStocks barbell targets steady positive NAV without custodial lockups.
 
 Reserve: https://ssr.fun/r/<PASTE_YOUR_RESERVE_MINT>
-Open-source Reserve Studio & 10-Bug Beta QA Lab I built for SSR creators: <PASTE_YOUR_GITHUB_PAGES_URL>
+Open-source Reserve Studio & 10-Bug Beta QA Lab I built for SSR creators: https://belnadir2005.github.io/ssrfun-reserve-studio/
 
 #SSRFUN #Solana #SuperteamEarn
 ```
@@ -71,7 +71,7 @@ SSR.FUN Beta Launch QA Dossier — 10 Reproducible Findings (verified 2026-11-28
 9. BUG-09 (Layout): /leaderboard truncates Reserve names and X handles even at 1280x800 desktop without hover tooltips.
 10. BUG-10 (Docs): Superteam listing highlights "800+ tokenized stocks and ETFs", but /docs never documents xStocks/ETFs or weekend liquidity spread caveats.
 
-I also built a zero-key open-source SSR.FUN Reserve Studio & Beta QA Lab (exact protocol fee/NAV engine + interactive QA dossier): <PASTE_YOUR_GITHUB_PAGES_URL>
+I also built a zero-key open-source SSR.FUN Reserve Studio & Beta QA Lab (exact protocol fee/NAV engine + interactive QA dossier): https://belnadir2005.github.io/ssrfun-reserve-studio/
 ```
 
 ---
@@ -98,8 +98,8 @@ I also built a zero-key open-source SSR.FUN Reserve Studio & Beta QA Lab (exact 
 ### Bonus Deliverable for Best Beta Contributor ($50 Track)
 To go beyond generic feedback, I built an open-source, zero-key **SSR.FUN Reserve Studio & Beta QA Lab** tailored 100% to SSR.FUN's mainnet Anchor protocol (`8hTW7fHwn8t8hcgTVeyAhHMiCTHGUP3783NWUTBBFwH9`):
 
-- **Live 1-Click Demo (Zero Keys Required):** `<PASTE_YOUR_GITHUB_PAGES_URL>`
-- **GitHub Repository (100% passing Vitest suite):** `<PASTE_YOUR_GITHUB_REPO_URL>`
+- **Live 1-Click Demo (Zero Keys Required):** https://belnadir2005.github.io/ssrfun-reserve-studio/
+- **GitHub Repository (100% passing Vitest suite):** https://github.com/belnadir2005/ssrfun-reserve-studio
 - **2-Minute Walkthrough Video:** `<PASTE_YOUR_VIDEO_LINK_IF_RECORDED>`
 
 **What's inside:**

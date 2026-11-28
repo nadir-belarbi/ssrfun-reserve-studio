@@ -58,7 +58,7 @@ export function LeaderboardWarRoom({
       'Why this basket? Combines Solana execution velocity with tokenized equities/ETFs & low-friction 0.5% mint / 0% redeem economics—no custodial lockups, 100% on-chain vaults.',
       '',
       'Reserve link: https://ssr.fun/r/<YOUR_RESERVE_MINT>',
-      'Open-source Reserve Studio & Beta QA Lab: <YOUR_PAGES_URL>',
+      'Open-source Reserve Studio & Beta QA Lab: https://belnadir2005.github.io/ssrfun-reserve-studio/',
       '#SSRFUN #Solana #SuperteamEarn',
     ].join('\n');
   }, [reserveName, reserveSymbol, assets, pnlResult.grossReturnPct]);
